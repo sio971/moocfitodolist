@@ -17,4 +17,4 @@ jobs:
 
       - name: Déclencher le déploiement sur Render
         if: success()
-        run: curl -X POST ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: curl -X POST ${{ secrets.DEPLOY_HOOK_URL }}
