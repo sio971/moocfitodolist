@@ -1,4 +1,4 @@
-name: CI/CD vers Render
+name: CI/CD vers Render (version 6)
 
 on:
   push:
